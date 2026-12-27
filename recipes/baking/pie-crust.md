@@ -51,3 +51,13 @@ Most recipes say to blend the butter until it's in pea-sized pieces, but you rea
 ### Mixing
 
 You can either use a food processor or mix by hand. I prefer to mix by hand to make sure I don't break up the butter too much, and I despise cleaning the food processor. If you're mixing by hand, you'll want to use a dough blender. I like [this one from OXO](https://www.amazon.com/dp/B000QJE48O). If you're using a food processor, pulse lightly and keep an eye on the size of the butter pieces.
+
+### Swapping some of the fat
+
+For different texture and flavor, swap 42–57 g (3–4 tbsp) of the butter for the same number of tablespoons of shortening, lard, beef suet, duck fat or an unsweetened nut butter. Chill it well first.
+
+## Variations
+
+### Cheddar crust
+
+A crisp crust for apple or savory pies. Pulse 150 g (1¼ cups) flour with ¾ tsp salt, then pulse in 85 g (¾ cup) grated sharp cheddar until it looks like coarse crumbs. Add 113 g (8 tbsp) cold, cubed butter and carry on as above.
